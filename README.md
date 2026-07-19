@@ -1,2 +1,2 @@
 # Student-Result-Management-System
-A Python-based Student Result Management System with CRUD operations, JSON file handling, grade calculation, and automated result generation.
+Student Result Management System is a Python command-line application that allows users to manage student records efficiently. It supports CRUD operations, JSON-based data storage, automatic total and average marks calculation, grade generation, pass/fail evaluation, and input validation for reliable record management.
