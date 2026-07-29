@@ -1,38 +1,35 @@
-# Student Management System
+# Student Result Management System
 
-A Python-based application designed to manage and organize student records efficiently.
+A Python-based application designed to manage student academic records and calculate student results efficiently.
 
 ## 📊 Project Overview
 
-The Student Management System is a Python application that allows users to manage student information through a simple and user-friendly interface. The project demonstrates the practical use of Python programming concepts for storing, retrieving, updating, and managing student records.
+The Student Result Management System is a Python application that helps manage student details, subject marks, total marks, percentage, and final results. The project demonstrates the practical implementation of core Python programming concepts.
 
 ## 🛠️ Technologies Used
 
 - Python
-- File Handling
-- Functions
-- Conditional Statements
-- Loops
-- Lists and Dictionaries
+- VS Code
 
 ## ✨ Key Features
 
-- Add new student records
-- View student details
-- Search for student records
-- Update student information
-- Delete student records
-- Manage student data efficiently
+- Add student details
+- Enter subject-wise marks
+- Calculate total marks
+- Calculate percentage
+- Display student results
+- Determine pass or fail status
+- Manage student academic records
 
-## 📌 Concepts Used
+## 📌 Python Concepts Used
 
 - Variables and Data Types
 - Conditional Statements
 - Loops
 - Functions
-- Lists
-- Dictionaries
-- File Handling
+- Lists and Dictionaries
+- User Input and Output
+
 
 ## 📁 Project Structure
 
@@ -43,6 +40,11 @@ student-management-system/
 └── README.md
 
 ```
+
+## 🎯 Project Objective
+
+The objective of this project is to apply core Python programming concepts to develop a simple and efficient system for managing and calculating student academic results.
+
 
 ## 👤 Author
 
